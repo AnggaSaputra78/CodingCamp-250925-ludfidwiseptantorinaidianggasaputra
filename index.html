@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universitas PGRI Ronggolawe Tuban</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+  <!-- Navbar -->
+  <header class="bg-blue-800 text-white p-4">
+    <nav class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl md:text-2xl font-bold">UNIROW Tuban</h1>
+
+      <!-- Menu Desktop -->
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="#about" class="hover:text-yellow-300">Tentang Kami</a></li>
+        <li><a href="#services" class="hover:text-yellow-300">Fakultas</a></li>
+        <li><a href="#contact" class="hover:text-yellow-300">Kontak</a></li>
+      </ul>
+
+      <!-- Tombol Hamburger -->
+      <button id="menuBtn" class="md:hidden focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Menu Mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-blue-700 p-4">
+      <ul class="space-y-3">
+        <li><a href="#home" class="block hover:text-yellow-300">Home</a></li>
+        <li><a href="#about" class="block hover:text-yellow-300">Tentang Kami</a></li>
+        <li><a href="#services" class="block hover:text-yellow-300">Fakultas</a></li>
+        <li><a href="#contact" class="block hover:text-yellow-300">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="text-center py-16 md:py-20 bg-gradient-to-r from-blue-700 to-blue-500 text-white px-4">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Universitas PGRI Ronggolawe Tuban</h2>
+    <p class="text-base md:text-lg mb-6">Kampus Unggul, Mandiri, dan Berdaya Saing Global</p>
+    <p class="max-w-2xl mx-auto text-sm md:text-base">
+      Universitas PGRI Ronggolawe Tuban (UNIROW) adalah perguruan tinggi swasta di Tuban, Jawa Timur,
+      yang berkomitmen mencetak lulusan berintegritas, profesional, dan siap bersaing di era global.
+    </p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-12 md:py-16 px-4">
+    <h3 class="text-2xl md:text-3xl font-bold text-center mb-8 text-blue-800">Tentang Kami</h3>
+    <p class="mb-6 text-justify text-sm md:text-base leading-relaxed">
+      Universitas PGRI Ronggolawe Tuban (UNIROW) didirikan oleh Yayasan Pembina Lembaga Pendidikan PGRI Tuban.
+      Kampus ini memiliki visi menjadi universitas yang unggul dalam ilmu pengetahuan, teknologi, dan seni
+      dengan dilandasi iman dan takwa. Misi UNIROW adalah menyelenggarakan pendidikan tinggi berkualitas,
+      penelitian yang bermanfaat, serta pengabdian kepada masyarakat untuk meningkatkan kesejahteraan bangsa.
+    </p>
+    <ul class="list-disc pl-6 space-y-2 text-sm md:text-base">
+      <li><strong>Visi:</strong> Menjadi Universitas unggul, mandiri, dan berdaya saing global.</li>
+      <li><strong>Misi:</strong> 
+        <ul class="list-disc pl-6">
+          <li>Menyelenggarakan pendidikan tinggi yang berkualitas.</li>
+          <li>Melaksanakan penelitian inovatif dan aplikatif.</li>
+          <li>Memberikan pengabdian masyarakat berbasis ilmu pengetahuan dan teknologi.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Fakultas/Services -->
+  <section id="services" class="bg-gray-100 py-12 md:py-16 px-4">
+    <div class="container mx-auto">
+      <h3 class="text-2xl md:text-3xl font-bold text-center mb-10 text-blue-800">Fakultas di UNIROW</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Ilmu Pendidikan (FIP)</h4>
+          <p class="text-sm">Menghasilkan tenaga pendidik profesional dan berkualitas di berbagai bidang.</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Teknik (FT)</h4>
+          <p class="text-sm">Fokus pada pengembangan teknologi, inovasi, dan rekayasa untuk kebutuhan industri modern.</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Perikanan (FAPERIK)</h4>
+          <p class="text-sm">Mengembangkan ilmu perikanan untuk mendukung ketahanan pangan dan ekonomi maritim.</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Ekonomi (FE)</h4>
+          <p class="text-sm">Berorientasi pada kewirausahaan, manajemen bisnis, dan pembangunan ekonomi masyarakat.</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Ilmu Sosial dan Ilmu Politik (FISIP)</h4>
+          <p class="text-sm">Mencetak generasi pemimpin dan praktisi sosial-politik yang kritis dan berintegritas.</p>
+        </div>
+        <div class="bg-white shadow-lg rounded-xl p-6 text-center">
+          <h4 class="text-lg font-semibold mb-2">Fakultas Keguruan dan Ilmu Pendidikan Bahasa</h4>
+          <p class="text-sm">Mengembangkan keilmuan bahasa, sastra, dan pendidikan bahasa yang unggul.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container mx-auto py-12 md:py-16 px-4">
+    <h3 class="text-2xl md:text-3xl font-bold text-center mb-10 text-blue-800">Hubungi Kami</h3>
+    <form id="contactForm" class="max-w-lg mx-auto bg-white shadow-lg rounded-xl p-6 md:p-8 space-y-4">
+      <div>
+        <label class="block mb-2 font-semibold">Nama</label>
+        <input type="text" id="nama" class="w-full border p-2 rounded text-sm md:text-base" placeholder="Masukkan Nama">
+      </div>
+      <div>
+        <label class="block mb-2 font-semibold">Email</label>
+        <input type="text" id="email" class="w-full border p-2 rounded text-sm md:text-base" placeholder="Masukkan Email">
+      </div>
+      <div>
+        <label class="block mb-2 font-semibold">Nomor Telepon</label>
+        <input type="text" id="telepon" class="w-full border p-2 rounded text-sm md:text-base" placeholder="Masukkan Nomor Telepon">
+      </div>
+      <div>
+        <label class="block mb-2 font-semibold">Pesan / Inquiries</label>
+        <textarea id="pesan" class="w-full border p-2 rounded text-sm md:text-base" rows="4" placeholder="Masukkan Pesan"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-700 text-white px-6 py-2 rounded hover:bg-blue-800 text-sm md:text-base">Kirim</button>
+      <p id="formMessage" class="mt-4 text-center font-semibold"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-white text-center py-4 text-sm md:text-base">
+    <p>&copy; 2025 Universitas PGRI Ronggolawe Tuban. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Script Menu & Validasi -->
+  <script>
+    // Toggle Mobile Menu
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Validasi Form
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      let nama = document.getElementById("nama").value.trim();
+      let email = document.getElementById("email").value.trim();
+      let telepon = document.getElementById("telepon").value.trim();
+      let pesan = document.getElementById("pesan").value.trim();
+      let message = document.getElementById("formMessage");
+
+      if (nama === "") {
+        message.textContent = "Nama tidak boleh kosong!";
+        message.className = "text-red-600";
+        return;
+      }
+      if (!email.includes("@")) {
+        message.textContent = "Email harus mengandung @!";
+        message.className = "text-red-600";
+        return;
+      }
+      if (!/^[0-9]+$/.test(telepon)) {
+        message.textContent = "Nomor telepon hanya boleh angka!";
+        message.className = "text-red-600";
+        return;
+      }
+      if (pesan === "") {
+        message.textContent = "Pesan tidak boleh kosong!";
+        message.className = "text-red-600";
+        return;
+      }
+
+      message.textContent = "Pesan berhasil dikirim! Terima kasih.";
+      message.className = "text-green-600";
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+</body>
+</html>
